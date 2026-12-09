@@ -128,3 +128,4 @@ up to date at the end of every milestone.
   can be wired), load dimmers, toggles, impulses, identify.
 - **Pause after a 429 or a 5xx** kept in `/data/state.json` (bounded to 6 h
   when read back); no other state is kept.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = the header logo of https://www.warema.com/en/ (inline SVG of the site's header component, https://www.warema.com/layout/dist/warema-websites-ui/p-051e153c.entry.js, "renderLogo", converted to a plain SVG file without any change of shape or colour; it includes the "Der SonnenLichtManager" banner of the header). No press kit found. https://www.warema.com/en/companies/legal-details_data-privacy.html: "WAREMA and the WAREMA logo are registered trademarks of WAREMA Renkhoff SE", no rule against reuse. Owner read there: WAREMA Renkhoff SE.

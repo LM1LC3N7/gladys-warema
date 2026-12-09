@@ -6,7 +6,7 @@ its **local API**, and offers the channels of your installation in the
 roofs, lights and switched loads, as well as your **WAREMA scenes**. Once a
 device is added, Gladys reads its state at the interval you choose and
 controls it through the box. Everything stays on your local network: no
-cloud. Unofficial, not affiliated with WAREMA.
+cloud. Unofficial integration.
 
 > **Development version (0.1).** Written from the WAREMA API documentation and
 > the pywmspro library, and tested against a simulated box only: it has
@@ -125,5 +125,4 @@ use it, with or without Gladys. Keep the box on a trusted network.
 
 Logic ported from [pywmspro](https://github.com/mback2k/pywmspro) (Apache-2.0)
 and the Home Assistant `wmspro` integration (Apache-2.0), after the API
-documentation published by WAREMA. WAREMA is a trademark of WAREMA Renkhoff SE;
-this project is not affiliated with WAREMA.
+documentation published by WAREMA. WAREMA and its logo are registered trademarks of WAREMA Renkhoff SE. This integration is unofficial and is not affiliated with WAREMA Renkhoff SE, nor endorsed or sponsored by it.

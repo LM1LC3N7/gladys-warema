@@ -6,7 +6,7 @@
 dimmers, light switches, switched loads) and its **scenes** become Gladys
 devices of the Discovery tab. Gladys reads their states and controls them
 through the free local API of the box, on the local network only (plain HTTP,
-no authentication). Unofficial, not affiliated with WAREMA.
+no authentication). Unofficial integration.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
@@ -109,5 +109,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under Apache-2.0, see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). WAREMA is a trademark of
-WAREMA Renkhoff SE; this project is not affiliated with WAREMA.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). WAREMA and its logo are registered trademarks of WAREMA Renkhoff SE. This integration is unofficial and is not affiliated with WAREMA Renkhoff SE, nor endorsed or sponsored by it.

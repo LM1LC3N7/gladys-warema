@@ -46,4 +46,4 @@ contains logic ported from the projects below, under their own licences.
 - "WMS WebControl pro API" documentation (warema_2064534_alhb_de_v0,
   2024-07-01) by WAREMA Renkhoff SE: the protocol, the parameters and the
   driving causes. No code of it; the API is described as freely accessible on
-  the local network. WAREMA is a trademark of WAREMA Renkhoff SE.
+  the local network. WAREMA and its logo are registered trademarks of WAREMA Renkhoff SE. This integration is unofficial and is not affiliated with WAREMA Renkhoff SE, nor endorsed or sponsored by it.

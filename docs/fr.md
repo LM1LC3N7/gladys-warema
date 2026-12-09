@@ -6,7 +6,7 @@ Cette intégration relie Gladys à **votre WAREMA WMS WebControl pro** par son
 toitures à lames, lumières et charges commutées, ainsi que vos **scènes
 WAREMA**. Une fois un appareil ajouté, Gladys lit son état à l'intervalle que
 vous choisissez et le pilote par la box. Tout reste sur votre réseau local :
-pas de cloud. Non officiel, sans lien avec WAREMA.
+pas de cloud. Intégration non officielle.
 
 > **Version de développement (0.1).** Écrite d'après la documentation de l'API
 > WAREMA et la bibliothèque pywmspro, et testée contre une box simulée
@@ -131,5 +131,4 @@ de confiance.
 
 Logique reprise de [pywmspro](https://github.com/mback2k/pywmspro) (Apache-2.0)
 et de l'intégration `wmspro` de Home Assistant (Apache-2.0), d'après la
-documentation de l'API publiée par WAREMA. WAREMA est une marque de WAREMA
-Renkhoff SE ; ce projet est sans lien avec WAREMA.
+documentation de l'API publiée par WAREMA. WAREMA et son logo sont des marques déposées de WAREMA Renkhoff SE. Cette intégration est non officielle, sans lien avec WAREMA Renkhoff SE ni approuvée par WAREMA Renkhoff SE.
